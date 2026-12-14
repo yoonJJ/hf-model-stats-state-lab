@@ -20,12 +20,12 @@ Hugging Face에서 가장 많이 사용되는 모델들의 메트릭 정보를 �
 
 | 단계 | 상태 관리 방식 | 상태 |
 | --- | --- | --- |
-| 0 | 프로젝트 세팅 + Hugging Face API 확인 | ✅ |
-| 1 | React Context API | ⬜ |
-| 2 | Redux | ⬜ |
-| 3 | Redux-saga (비동기 처리) | ⬜ |
-| 4 | Zustand | ⬜ |
-| 5 | (선택) TanStack Query로 서버 상태 분리 | ⬜ |
+| 0 | 프로젝트 세팅 + Hugging Face API 확인 | 완료 |
+| 1 | React Context API | 예정 |
+| 2 | Redux | 예정 |
+| 3 | Redux-saga (비동기 처리) | 예정 |
+| 4 | Zustand | 예정 |
+| 5 | (선택) TanStack Query로 서버 상태 분리 | 예정 |
 
 ## 기술 스택
 
